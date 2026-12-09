@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "collins-cobuild-macos-dict"
+version = "1.0.0"
+description = "Unofficial converter & native stylesheet pipeline for building macOS Dictionary.app bundles from unencrypted dictionary exports"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+    "lxml>=5.0",
+]
+
+[project.scripts]
+collins-macdict = "collins_macdict.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/yzforge/collins-cobuild-macos-dict"
+Repository = "https://github.com/yzforge/collins-cobuild-macos-dict"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+collins_macdict = ["assets/*.css"]

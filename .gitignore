@@ -1,0 +1,23 @@
+# Never commit copyrighted dictionary sources, media, or compiled bundles
+*.mdx
+*.mdd
+*.dictionary/
+*.dmg
+data/
+build/
+dist/
+tools/
+
+# Original community stylesheets & extracted copyrighted front/back matter
+colcobuildstyle*.css
+front_back_matter.xml
+
+# Python / virtualenv / IDE / macOS
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
